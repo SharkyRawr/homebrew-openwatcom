@@ -7,6 +7,12 @@ class OpenwatcomV2 < Formula
   license "Watcom-1.0"
   head "https://github.com/open-watcom/open-watcom-v2/releases/download/Current-build/ow-snapshot.tar.xz"
 
+  bottle do
+    root_url "https://github.com/SharkyRawr/homebrew-openwatcom/releases/download/openwatcom-v2-2026-12-05"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "97c7a6c2001da34bb758a6e53482cd0b1f116f277ff05c14117cdccbb18ceb2f"
+  end
+
   # The snapshot is a multi-platform distribution.
   # macOS host binaries are in bino64 (Intel) and armo64 (Apple Silicon).
 
