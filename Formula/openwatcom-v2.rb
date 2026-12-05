@@ -9,8 +9,8 @@ class OpenwatcomV2 < Formula
 
   bottle do
     root_url "https://github.com/SharkyRawr/homebrew-openwatcom/releases/download/openwatcom-v2-2026-12-05"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "97c7a6c2001da34bb758a6e53482cd0b1f116f277ff05c14117cdccbb18ceb2f"
+    rebuild 2
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "8d49405fab34b0cd670cf1361aad3377d127827a3bb7542e0f8b8f5bab981586"
   end
 
   # The snapshot is a multi-platform distribution.
